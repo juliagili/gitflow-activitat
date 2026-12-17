@@ -1,0 +1,13 @@
+Linia 1 de B
+Linia 2 de B
+Linia 3 COMUNA
+Linia 4 de A
+Linia 5 de A
+Linia 6 de A
+Linia 7 COMUNA
+Linia 8 de B
+Linia 9 de B
+Linia 10 de B
+Linia 8 de A
+Linia 9 de A
+Linia 10 de A
