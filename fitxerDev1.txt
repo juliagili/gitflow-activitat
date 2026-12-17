@@ -11,3 +11,4 @@ Linia 10 de B
 Linia 8 de A
 Linia 9 de A
 Linia 10 de A
+Correccio urgent (hotfix)
